@@ -87,7 +87,7 @@ No physical timing signoff.
 
 ## 7. Waveform Evidence
 
-Waveform screenshot pending.
+![Waveform](../screenshots/digital_controller_waveform.png)
 
 ## 8. Validation Results
 
