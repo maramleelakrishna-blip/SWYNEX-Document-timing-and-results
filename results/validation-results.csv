@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+V01,Normal supplied dataset,Accepted,Accepted,PASS,V01_validation.txt
+V02,Synthetic missing input_a,Rejected,Rejected,PASS,V02_validation.txt
+V03,Synthetic invalid input_a=2,Rejected,Rejected,PASS,V03_validation.txt

@@ -1,0 +1,20 @@
+DIGITAL CONTROLLER - TIMING ANALYSIS
+SWYNEX Internship - Task 04
+
+VCD timescale: 1 ps
+Total simulation duration: 160 ns
+Configured test vector interval: 10 ns
+
+Observed output transitions:
+0 ns : Output = 0
+70 ns : Output = 1
+80 ns : Output = 0
+
+Observed HIGH intervals:
+70 ns to 80 ns | Duration: 10 ns
+
+Limitations:
+Functional RTL simulation only.
+No physical propagation delay measurement.
+No setup or hold timing analysis.
+No physical timing signoff.

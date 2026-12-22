@@ -1,0 +1,16 @@
+V01: Normal supplied dataset
+Expected: Accepted
+Observed: Accepted
+Result: PASS
+
+V02: Synthetic missing input_a
+Expected: Rejected
+Observed: Rejected
+Result: PASS
+
+V03: Synthetic invalid input_a=2
+Expected: Rejected
+Observed: Rejected
+Result: PASS
+
+Validation passed: 3/3

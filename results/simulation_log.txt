@@ -1,0 +1,24 @@
+VCD info: dumpfile results/waveform.vcd opened for output.
+DIGITAL CONTROLLER TESTBENCH
+T01 | Expected=0 Observed=0 | PASS
+T02 | Expected=0 Observed=0 | PASS
+T03 | Expected=0 Observed=0 | PASS
+T04 | Expected=0 Observed=0 | PASS
+T05 | Expected=0 Observed=0 | PASS
+T06 | Expected=0 Observed=0 | PASS
+T07 | Expected=0 Observed=0 | PASS
+T08 | Expected=1 Observed=1 | PASS
+T09 | Expected=0 Observed=0 | PASS
+T10 | Expected=0 Observed=0 | PASS
+T11 | Expected=0 Observed=0 | PASS
+T12 | Expected=0 Observed=0 | PASS
+T13 | Expected=0 Observed=0 | PASS
+T14 | Expected=0 Observed=0 | PASS
+T15 | Expected=0 Observed=0 | PASS
+T16 | Expected=0 Observed=0 | PASS
+----------------------------
+Total tests : 16
+Passed      : 16
+Failed      : 0
+TESTBENCH PASSED
+testbench/digital_controller_tb.v:91: $finish called at 160000 (1ps)

@@ -1,0 +1,9 @@
+Test: Synthetic invalid input_a=2
+Exit code: 1
+
+Traceback (most recent call last):
+  File "C:\Users\maram\AppData\Local\Temp\tmpqgodholm\scripts\prepare_vectors.py", line 28, in <module>
+    raise ValueError(
+        f"{case_id}: Invalid or missing {field}"
+    )
+ValueError: T01: Invalid or missing input_a

@@ -1,0 +1,25 @@
+# Original supplied datasets
+data/
+
+# Previous task backup
+task3_backup/
+
+# Compiled simulation files
+*.vvp
+
+# Working test vectors
+results/test_vectors.txt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Credentials
+.env
